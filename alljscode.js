@@ -1,3 +1,7 @@
+console.log('HelloWorld')
+console.log('Welcome TNTs!')
+console.log('Hello, Javascript!')
+console.log('Hello World!')
 //Bolean - true/false
 let isIceCreamCold = true;
 //Number
@@ -22,12 +26,12 @@ console.log('Function added:', added(2, 3))
 
 class Animal {
   move(distanceInMeters = 0){
-    console.log('Animal moved ${distanceInMeters}m.');
+    console.log('Animal moved ' + distanceInMeters + 'm.');
   }
 }
 
 
-class Dog extends Animals {
+class Dog extends Animal {
   bark() {
     console.log('Woof! Woof!');
   }
@@ -47,7 +51,7 @@ let boss = {
   address: "Scarton, PA"
 }
 
-Console.log("The world's best boss is:", boss.name, boss.phone, boss.address);
+console.log("The world's best boss is:", boss.name, boss.phone, boss.address);
 
 
 
@@ -112,7 +116,7 @@ let num = [1, 2, 5, 6, 10, 20, 100, 200];
 
 //Starting with the 'nums' array, create a new array that only has numbers less than 20
 
-const smallNums = nums.filter((elt) => elt < 20);
+const smallNums = num.filter((elt) => elt < 20);
 
 
 
